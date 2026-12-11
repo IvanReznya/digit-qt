@@ -1,0 +1,22 @@
+{
+  "architecture": [
+    64,
+    64,
+    100,
+    64,
+    10
+  ],
+  "hidden_size": 64,
+  "seed": 42,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "max_epoch": 400,
+  "patience": 30,
+  "best_epoch": 66,
+  "best_val_loss": 0.071901835501194,
+  "test_accuracy": 0.9666666388511658,
+  "dataset": "sklearn.datasets.load_digits",
+  "train_size": 1149,
+  "val_size": 288,
+  "test_size": 360
+}

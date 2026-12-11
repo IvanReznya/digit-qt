@@ -1,0 +1,10 @@
+{
+  "hidden_size": 64,
+  "seed": 42,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "max_epoch": 400,
+  "patience": 20,
+  "best_epoch": 396,
+  "best_val_loss": 0.04155234696827392
+}
